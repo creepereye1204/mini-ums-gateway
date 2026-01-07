@@ -1,0 +1,17 @@
+## .NET 빌드 산출물
+bin/
+obj/
+*.user
+.vs/
+*.suo
+.idea/
+
+## 환경설정
+.env
+*.local
+appsettings.*.json
+!appsettings.json
+
+## 개인 파일
+resume.html
+README (3).md
